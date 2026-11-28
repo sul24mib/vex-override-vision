@@ -1,0 +1,16 @@
+Detector v2 (YOLO11m, 15 classes) on the Jetson AGX Orin, 2026-11-03 (run_v2_trt.sh, yolo_speed.py)
+
+Speed: sets of 4 camera pictures at once (20 moments x 3 repeats, after warm-up)
+  size  version            ms per set (median)  ms per set (95%)  sets per second
+  640   normal (PyTorch)          85.8               87.1               11.7
+  640   TensorRT FP16             55.7               58.9               18.0
+  416   normal (PyTorch)          46.7               47.2               21.4
+  416   TensorRT FP16             35.1               37.5               28.5
+
+Accuracy on the 35 test pictures, 640 px
+  normal (PyTorch)   mAP50 0.747  mAP50-95 0.374  precision 0.782  recall 0.754
+  TensorRT FP16      mAP50 0.762  mAP50-95 0.369  precision 0.762  recall 0.746
+  -> the same within noise: FP16 costs no accuracy.
+
+Target: 10 field updates per second with room to spare (15 sets/s). v2 + TensorRT FP16 at 640 px: 18.0 -> fits.
+Only the detector is timed here; camera capture, the Pi -> Jetson link and later steps (distance, memory) come on top.

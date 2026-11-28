@@ -49,6 +49,7 @@ def main():
     ap.add_argument("--epochs", type=int, default=60)
     ap.add_argument("--imgsz", type=int, default=640)
     ap.add_argument("--batch", type=int, default=16)
+    ap.add_argument("--patience", type=int, default=15, help="stop after this many epochs without improvement")
     ap.add_argument("--project", default="runs_override")
     ap.add_argument("--name", default="v1")
     args = ap.parse_args()
@@ -60,18 +61,18 @@ def main():
 
     model = YOLO(model_name)
     model.train(data=args.data, epochs=args.epochs, imgsz=args.imgsz, batch=args.batch, device=0,
-                workers=4, patience=15, project=args.project, name=args.name, exist_ok=True,
+                workers=4, patience=args.patience, project=args.project, name=args.name, exist_ok=True,
                 plots=True, verbose=False)
-    run_dir = os.path.join(args.project, args.name)
+    run_dir = str(model.trainer.save_dir)  # Ultralytics may put it under runs/detect/, so ask it where
+    out_project, out_name = os.path.dirname(run_dir), os.path.basename(run_dir)
     best = YOLO(os.path.join(run_dir, "weights", "best.pt"))
 
-    # Score on the held-out last 20% of the recording. These test labels are unchecked drafts,
-    # so this measures agreement with the colour+SAM 2 labels, not true accuracy.
-    metrics = best.val(data=args.data, split="test", imgsz=args.imgsz, device=0, project=args.project,
-                       name=args.name + "_test", exist_ok=True, plots=True, verbose=False)
+    # Score on the held-out test split (as good as its labels: draft labels for v1, hand-checked for v2)
+    metrics = best.val(data=args.data, split="test", imgsz=args.imgsz, device=0, project=out_project,
+                       name=out_name + "_test", exist_ok=True, plots=True, verbose=False)
     names = best.names
     lines = [f"model {model_name}, {args.epochs} epochs max, imgsz {args.imgsz}",
-             f"TEST (draft labels): mAP50 {metrics.box.map50:.3f}  mAP50-95 {metrics.box.map:.3f}  "
+             f"TEST: mAP50 {metrics.box.map50:.3f}  mAP50-95 {metrics.box.map:.3f}  "
              f"precision {metrics.box.mp:.3f}  recall {metrics.box.mr:.3f}"]
     for i, c in enumerate(metrics.box.ap_class_index):
         lines.append(f"  {names[int(c)]:12s} mAP50 {metrics.box.ap50[i]:.3f}")
@@ -81,10 +82,10 @@ def main():
     # Pictures of predictions on a spread of test frames, to look at by eye
     test_imgs = sorted(glob.glob(os.path.join(os.path.dirname(args.data), "images", "test", "*.jpg")))
     sample = test_imgs[:: max(1, len(test_imgs) // 24)][:24]
-    best.predict(sample, imgsz=args.imgsz, device=0, conf=0.25, save=True, project=args.project,
-                 name=args.name + "_test_pictures", exist_ok=True, verbose=False)
+    best.predict(sample, imgsz=args.imgsz, device=0, conf=0.25, save=True, project=out_project,
+                 name=out_name + "_test_pictures", exist_ok=True, verbose=False)
     print(f"saved {run_dir}/weights/best.pt, {run_dir}/test_metrics.txt, "
-          f"{args.project}/{args.name}_test_pictures/", flush=True)
+          f"{out_project}/{out_name}_test_pictures/", flush=True)
 
 
 if __name__ == "__main__":

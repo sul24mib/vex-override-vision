@@ -1,0 +1,19 @@
+v1 vs v2 on the same 35 hand-labelled test pictures (latest in time, frames 9341-9811), 2026-11-03
+
+Class          v1 mAP50   v2 mAP50   boxes in the 35 test pictures
+yellow part      0.487      0.642     244
+blue part        0.503      0.575      56
+red part         0.466      0.644     136
+red goal         0.167      0.934      14
+blue goal        0.000      0.124       2   (too few to judge)
+mean of these    0.325      0.584
+
+v2 on all 15 classes: mAP50 0.747  mAP50-95 0.374  precision 0.781  recall 0.754
+  pin 0.701 (308 boxes), cup 0.717 (222), neutral goal 0.972 (36), person 0.978 (7), robot 0.221 (7),
+  red/blue/yellow toggle 0.995/0.925/0.995 (10/13/1), red/blue loader 0.878/0.905 (19/10)
+
+v1: YOLO11m, 5 classes, trained on automatic colour + SAM 2 labels.
+v2: YOLO11m, 15 classes, trained on 146 hand-corrected pictures (cleaned by clean_labels.py), best of 97 epochs.
+Caveat: the test pictures come from the same recording as the training pictures (same day, lights and camera
+positions, about 2 s after the last validation picture), so these scores are optimistic. Classes with under
+~15 test boxes are too few to trust. The real test is a new recording from a different camera angle.

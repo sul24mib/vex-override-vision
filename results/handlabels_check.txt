@@ -1,0 +1,27 @@
+pictures: 201 (141 test, 60 hard); empty pictures: 3 ['batch_2/cam0_08781', 'batch_4/cam0_08521', 'batch_4/cam2_08781']
+class          boxes(test) boxes(hard) in #pictures
+yellow part            816         349          182
+blue part              162          91          134
+red part               357         150          170
+red goal                51          23           58
+blue goal               18          31           34
+robot                   27          15           29
+person                  21          12           29
+pin                    710         331          178
+neutral goal           118          51          100
+cup                    670         310          157
+red toggle              45          11           56
+blue toggle             52           0           52
+yellow toggle            4          20           24
+red loader              44          17           59
+blue loader             37          17           54
+total boxes: 4560
+
+halves with no pin box: 125 pictures, 408 boxes
+   batch_1/cam0_04651 (11), batch_1/cam3_02231 (9), batch_3/cam1_09511 (9), batch_4/cam3_03461 (9), batch_1/cam2_08281 (8), batch_1/cam3_00121 (8), batch_1/cam0_03091 (7), batch_1/cam3_08791 (7), batch_3/cam1_09681 (7), batch_3/cam3_03121 (7), batch_4/cam1_08951 (7), batch_1/cam2_08111 (6), batch_1/cam3_09641 (6), batch_2/cam2_08151 (6), batch_3/cam0_09511 (6), batch_3/cam1_02121 (6), batch_3/cam1_09081 (6), batch_4/cam0_09381 (6), batch_4/cam1_09551 (6), batch_1/cam0_00011 (5), batch_1/cam0_06391 (5), batch_1/cam0_07881 (5), batch_1/cam0_08051 (5), batch_1/cam1_08481 (5), batch_1/cam2_04681 (5), batch_1/cam3_09471 (5), batch_2/cam1_09471 (5), batch_3/cam0_02201 (5), batch_3/cam3_09381 (5), batch_4/cam0_08181 (5), batch_4/cam0_09731 (5), batch_1/cam1_09421 (4), batch_1/cam3_09301 (4), batch_2/cam0_06751 (4), batch_2/cam1_01531 (4), batch_2/cam1_08871 (4), batch_2/cam3_04301 (4), batch_2/cam3_08661 (4), batch_3/cam0_07961 (4), batch_3/cam3_07921 (4), batch_4/cam1_09731 (4), batch_4/cam2_08071 (4), batch_4/cam2_08241 (4), batch_4/cam3_04981 (4), batch_1/cam1_06611 (3), batch_1/cam1_07961 (3), batch_1/cam1_08831 (3), batch_1/cam2_02351 (3), batch_1/cam3_05351 (3), batch_1/cam3_08601 (3), batch_1/cam3_08961 (3), batch_2/cam1_09041 (3), batch_2/cam1_09641 (3), batch_2/cam2_03721 (3), batch_2/cam3_05691 (3), batch_3/cam1_00011 (3), batch_3/cam1_08911 (3), batch_3/cam3_00901 (3), batch_3/cam3_08701 (3), batch_4/cam0_09551 (3), batch_4/cam1_04451 (3), batch_4/cam1_07921 (3), batch_4/cam3_01451 (3), batch_4/cam3_08561 (3), batch_4/cam3_09771 (3), batch_1/cam0_08221 (2), batch_1/cam0_09081 (2), batch_1/cam0_09251 (2), batch_1/cam1_08131 (2), batch_1/cam1_09601 (2), batch_1/cam2_09371 (2), batch_1/cam3_09811 (2), batch_2/cam0_03391 (2), batch_2/cam0_09301 (2), batch_2/cam0_09471 (2), batch_2/cam1_03611 (2), batch_2/cam1_09811 (2), batch_2/cam2_08321 (2), batch_2/cam3_09001 (2), batch_2/cam3_09171 (2), batch_3/cam0_03731 (2), batch_3/cam0_08481 (2), batch_3/cam0_09341 (2), batch_3/cam0_09681 (2), batch_3/cam1_09261 (2), batch_3/cam2_08361 (2), batch_3/cam3_04631 (2), batch_3/cam3_09211 (2), batch_3/cam3_09561 (2), batch_3/cam3_09731 (2), batch_4/cam1_00491 (2), batch_4/cam1_08261 (2), batch_4/cam1_08611 (2), batch_4/cam1_08781 (2), batch_4/cam1_09131 (2), batch_4/cam1_09301 (2), batch_4/cam2_08401 (2), batch_4/cam3_06571 (2), batch_4/cam3_08911 (2), batch_4/cam3_09431 (2), batch_4/cam3_09601 (2), batch_1/cam0_01521 (1), batch_1/cam0_09421 (1), batch_1/cam1_01011 (1), batch_1/cam1_09001 (1), batch_1/cam1_09171 (1), batch_1/cam1_09771 (1), batch_1/cam2_08451 (1), batch_2/cam0_00331 (1), batch_2/cam0_07921 (1), batch_2/cam0_08611 (1), batch_2/cam1_08181 (1), batch_2/cam1_08701 (1), batch_2/cam3_08831 (1), batch_2/cam3_09511 (1), batch_2/cam3_09681 (1), batch_3/cam0_05491 (1), batch_3/cam1_08221 (1), batch_3/cam1_08741 (1), batch_3/cam2_05591 (1), batch_3/cam2_08031 (1), batch_3/cam2_08191 (1), batch_3/cam2_08631 (1), batch_4/cam1_08091 (1), batch_4/cam2_06151 (1)
+
+pin box with no half inside: 21 pictures, 25 boxes
+   batch_1/cam2_02351 (2), batch_1/cam3_03761 (2), batch_3/cam1_00011 (2), batch_4/cam2_08401 (2), batch_1/cam0_00011 (1), batch_1/cam1_09001 (1), batch_1/cam1_09171 (1), batch_1/cam1_09421 (1), batch_1/cam2_08451 (1), batch_1/cam3_02231 (1), batch_2/cam0_01821 (1), batch_2/cam0_03391 (1), batch_2/cam3_04301 (1), batch_2/cam3_05691 (1), batch_2/cam3_09681 (1), batch_3/cam1_08741 (1), batch_3/cam3_03121 (1), batch_4/cam1_08261 (1), batch_4/cam1_08951 (1), batch_4/cam1_09301 (1), batch_4/cam3_03461 (1)
+
+tiny box (under 6 px): 6 pictures, 6 boxes
+   batch_2/cam0_09811 (1), batch_3/cam1_00011 (1), batch_3/cam1_02121 (1), batch_3/cam1_08221 (1), batch_3/cam1_09081 (1), batch_3/cam1_09261 (1)
