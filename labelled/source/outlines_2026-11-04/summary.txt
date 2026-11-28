@@ -1,0 +1,22 @@
+201 pictures, 4942 objects, 138 s
+flags: ok 4724, mismatch 179, pieces 35, tiny 3, empty 1
+pin outlines widened by more than 30% to cover both halves: 70
+
+how well each hand box matches the box around its outline (1 = exactly; 0.5 = graded as correct):
+class          objects  median under 0.5   flags
+yellow part       1184    0.76        57   mismatch 55, tiny 2, pieces 1, empty 1
+blue part          235    0.74        30   mismatch 29, tiny 1
+red part           509    0.77        30   mismatch 28, pieces 3
+red goal            73    0.79         3   pieces 3, mismatch 2
+blue goal           54    0.77         1   mismatch 1
+robot               51    0.85         0   
+person              37    0.82         1   pieces 1
+pin               1381    0.76        61   mismatch 60, pieces 22
+neutral goal       169    0.79         0   pieces 2
+cup                997    0.79         1   pieces 2, mismatch 1
+red toggle          60    0.78         1   mismatch 1
+blue toggle         52    0.85         0   
+yellow toggle       24    0.82         1   mismatch 1
+red loader          62    0.78         1   mismatch 1
+blue loader         54    0.85         0   pieces 1
+all               4942    0.78       187

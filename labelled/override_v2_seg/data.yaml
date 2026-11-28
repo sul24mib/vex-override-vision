@@ -1,0 +1,21 @@
+# No 'path:' line, so Ultralytics uses the folder this file is in. Pass the FULL path to this file,
+# e.g. data="$PWD/labelled/override_v2_seg/data.yaml": a relative path is looked up in Ultralytics' own datasets folder.
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: yellow part
+  1: blue part
+  2: red part
+  3: red goal
+  4: blue goal
+  5: robot
+  6: person
+  7: pin
+  8: neutral goal
+  9: cup
+  10: red toggle
+  11: blue toggle
+  12: yellow toggle
+  13: red loader
+  14: blue loader

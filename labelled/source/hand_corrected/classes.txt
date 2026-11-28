@@ -1,0 +1,7 @@
+yellow part
+blue part
+red part
+red goal
+blue goal
+robot
+person

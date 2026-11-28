@@ -1,0 +1,362 @@
+batch,picture,change,class before,box (class x y w h)
+batch_1,cam0_00011,deleted: not a pin half,blue part,1 0.1958 0.8577 0.0492 0.0674
+batch_1,cam0_00011,added: pin box,pin,7 0.0121 0.9788 0.0242 0.0425
+batch_1,cam0_00011,added: pin box,pin,7 0.1952 0.8650 0.0293 0.0531
+batch_1,cam0_00011,added: pin box,pin,7 0.0733 0.7171 0.0767 0.1649
+batch_1,cam0_00011,added: pin box,pin,7 0.7551 0.2269 0.0539 0.0788
+batch_1,cam0_01521,deleted: not an object,blue part,1 0.6204 0.6120 0.0222 0.0316
+batch_1,cam0_03091,relabelled -> blue goal,blue part,4 0.8180 0.9110 0.1119 0.1325
+batch_1,cam0_03091,deleted: not an object,red part,2 0.4363 0.5319 0.0773 0.0163
+batch_1,cam0_03091,added: pin box,pin,7 0.0209 0.8361 0.0417 0.0892
+batch_1,cam0_03091,added: pin box,pin,7 0.0812 0.7255 0.0343 0.0346
+batch_1,cam0_03091,added: pin box,pin,7 0.8254 0.7881 0.0586 0.1187
+batch_1,cam0_03091,added: pin box,pin,7 0.8313 0.5737 0.0531 0.1175
+batch_1,cam0_03091,added: pin box,pin,7 0.9414 0.6863 0.0422 0.1225
+batch_1,cam0_04651,deleted: not a pin half,blue part,1 0.3198 0.7434 0.0569 0.0405
+batch_1,cam0_04651,relabelled -> red toggle,red part,10 0.9824 0.7837 0.0352 0.0544
+batch_1,cam0_04651,deleted: not a pin half,blue part,1 0.2997 0.9331 0.0178 0.0535
+batch_1,cam0_04651,added: pin box,pin,7 0.4962 0.9706 0.0642 0.0588
+batch_1,cam0_04651,added: pin box,pin,7 0.5677 0.9807 0.0393 0.0387
+batch_1,cam0_04651,added: pin box,pin,7 0.2177 0.9906 0.0505 0.0187
+batch_1,cam0_04651,added: pin box,pin,7 0.0085 0.9268 0.0170 0.0367
+batch_1,cam0_04651,added: pin box,pin,7 0.3123 0.9444 0.0272 0.0418
+batch_1,cam0_04651,added: pin box,pin,7 0.3248 0.8829 0.0259 0.0444
+batch_1,cam0_04651,added: pin box,pin,7 0.5910 0.2494 0.0680 0.1163
+batch_1,cam0_06391,deleted: not a pin half,blue part,1 0.1735 0.9868 0.0520 0.0252
+batch_1,cam0_06391,deleted: not a pin half,blue part,1 0.2202 0.9880 0.0401 0.0222
+batch_1,cam0_06391,added: pin box,pin,7 0.2525 0.9272 0.0506 0.0795
+batch_1,cam0_06391,added: pin box,pin,7 0.1933 0.9299 0.0572 0.1402
+batch_1,cam0_06391,added: pin box,pin,7 0.1902 0.6713 0.0648 0.1450
+batch_1,cam0_07881,added: pin box,pin,7 0.6364 0.9012 0.0947 0.0993
+batch_1,cam0_07881,added: pin box,pin,7 0.5135 0.9887 0.0510 0.0227
+batch_1,cam0_07881,added: pin box,pin,7 0.6251 0.8362 0.0610 0.0613
+batch_1,cam0_07881,added: pin box,pin,7 0.5784 0.8200 0.0306 0.0369
+batch_1,cam0_08051,added: pin box,pin,7 0.8931 0.8646 0.0832 0.1390
+batch_1,cam0_08051,added: pin box,pin,7 0.9001 0.9545 0.0877 0.0909
+batch_1,cam0_08051,added: pin box,pin,7 0.9324 0.7679 0.0943 0.0953
+batch_1,cam0_08051,added: pin box,pin,7 0.4372 0.9778 0.1569 0.0443
+batch_1,cam0_08221,added: pin box,pin,7 0.5411 0.6994 0.1218 0.2198
+batch_1,cam0_08221,added: pin box,pin,7 0.5414 0.4794 0.0875 0.1762
+batch_1,cam0_09081,added: pin box,pin,7 0.0804 0.9778 0.1160 0.0444
+batch_1,cam0_09251,added: pin box,pin,7 0.0384 0.9732 0.0767 0.0537
+batch_1,cam0_09421,added: pin box,pin,7 0.3930 0.8431 0.0281 0.0288
+batch_1,cam1_01011,added: pin box,pin,7 0.5586 0.3044 0.0344 0.0938
+batch_1,cam1_06611,relabelled -> blue goal,blue part,4 0.0446 0.9330 0.0892 0.1340
+batch_1,cam1_06611,added: pin box,pin,7 0.9776 0.7239 0.0447 0.1823
+batch_1,cam1_06611,added: pin box,pin,7 0.0041 0.7554 0.0081 0.0770
+batch_1,cam1_07961,added: pin box,pin,7 0.2525 0.5357 0.0387 0.0678
+batch_1,cam1_07961,added: pin box,pin,7 0.1847 0.5097 0.0635 0.0638
+batch_1,cam1_07961,added: pin box,pin,7 0.0150 0.5926 0.0277 0.0320
+batch_1,cam1_08131,added: pin box,pin,7 0.7754 0.6546 0.1312 0.1060
+batch_1,cam1_08131,added: pin box,pin,7 0.9861 0.7146 0.0279 0.0831
+batch_1,cam1_08481,added: pin box,pin,7 0.5425 0.7565 0.0789 0.1856
+batch_1,cam1_08481,added: pin box,pin,7 0.4782 0.6295 0.0639 0.0810
+batch_1,cam1_08481,added: pin box,pin,7 0.5375 0.6130 0.0612 0.0765
+batch_1,cam1_08831,added: pin box,pin,7 0.7215 0.3563 0.0323 0.0573
+batch_1,cam1_08831,added: pin box,pin,7 0.9574 0.3056 0.0211 0.0388
+batch_1,cam1_08831,added: pin box,pin,7 0.6621 0.0706 0.0430 0.0713
+batch_1,cam1_09001,added: pin box,pin,7 0.2055 0.4175 0.0297 0.0525
+batch_1,cam1_09171,added: pin box,pin,7 0.8875 0.3570 0.0273 0.0434
+batch_1,cam1_09421,added: pin box,pin,7 0.2441 0.7498 0.0329 0.1097
+batch_1,cam1_09421,added: pin box,pin,7 0.0168 0.6329 0.0335 0.0848
+batch_1,cam1_09421,added: pin box,pin,7 0.0202 0.8288 0.0405 0.1009
+batch_1,cam1_09601,added: pin box,pin,7 0.2334 0.7524 0.0362 0.0882
+batch_1,cam1_09601,added: pin box,pin,7 0.2540 0.5551 0.0213 0.0497
+batch_1,cam1_09771,added: pin box,pin,7 0.0231 0.5313 0.0376 0.0588
+batch_1,cam2_02351,added: pin box,pin,7 0.6923 0.2447 0.0577 0.0501
+batch_1,cam2_02351,added: pin box,pin,7 0.9883 0.5263 0.0234 0.0503
+batch_1,cam2_02351,added: pin box,pin,7 0.9374 0.5277 0.0829 0.1207
+batch_1,cam2_04681,deleted: not an object,red part,2 0.2326 0.5651 0.0891 0.0517
+batch_1,cam2_04681,added: pin box,pin,7 0.2415 0.1752 0.0747 0.0490
+batch_1,cam2_04681,added: pin box,pin,7 0.1261 0.2298 0.0462 0.0993
+batch_1,cam2_04681,added: pin box,pin,7 0.7141 0.1399 0.0343 0.0519
+batch_1,cam2_04681,added: pin box,pin,7 0.1551 0.0887 0.0336 0.0650
+batch_1,cam2_08111,added: pin box,pin,7 0.2407 0.4526 0.0543 0.1240
+batch_1,cam2_08111,added: pin box,pin,7 0.3540 0.2785 0.0278 0.0487
+batch_1,cam2_08111,added: pin box,pin,7 0.0870 0.4814 0.0524 0.1015
+batch_1,cam2_08111,added: pin box,pin,7 0.5561 0.4844 0.0276 0.0470
+batch_1,cam2_08111,added: pin box,pin,7 0.5787 0.3671 0.0640 0.0855
+batch_1,cam2_08111,added: pin box,pin,7 0.7598 0.1581 0.0508 0.1088
+batch_1,cam2_08281,added: pin box,pin,7 0.4545 0.4788 0.0420 0.1281
+batch_1,cam2_08281,added: pin box,pin,7 0.8602 0.2552 0.0405 0.0395
+batch_1,cam2_08281,added: pin box,pin,7 0.7542 0.2464 0.0509 0.0548
+batch_1,cam2_08281,added: pin box,pin,7 0.4874 0.5146 0.0474 0.1396
+batch_1,cam2_08281,added: pin box,pin,7 0.4859 0.5478 0.0500 0.0741
+batch_1,cam2_08281,added: pin box,pin,7 0.8059 0.2181 0.0289 0.0513
+batch_1,cam2_08451,added: pin box,pin,7 0.5766 0.0994 0.0516 0.0813
+batch_1,cam2_09371,added: pin box,pin,7 0.9081 0.3668 0.0519 0.0911
+batch_1,cam2_09371,added: pin box,pin,7 0.9306 0.3402 0.0205 0.0453
+batch_1,cam3_00121,deleted: not an object,yellow part,0 0.6754 0.7903 0.0194 0.0370
+batch_1,cam3_00121,added: pin box,pin,7 0.7659 0.7529 0.1046 0.1261
+batch_1,cam3_00121,added: pin box,pin,7 0.1845 0.6155 0.0356 0.1285
+batch_1,cam3_00121,added: pin box,pin,7 0.4580 0.8093 0.1082 0.1361
+batch_1,cam3_00121,added: pin box,pin,7 0.8385 0.7072 0.0535 0.1072
+batch_1,cam3_00121,added: pin box,pin,7 0.5777 0.1219 0.0586 0.1087
+batch_1,cam3_02231,added: pin box,pin,7 0.5020 0.6460 0.0949 0.1017
+batch_1,cam3_02231,added: pin box,pin,7 0.6512 0.8558 0.1353 0.1997
+batch_1,cam3_02231,added: pin box,pin,7 0.6137 0.6186 0.0530 0.0540
+batch_1,cam3_02231,added: pin box,pin,7 0.6603 0.6266 0.0297 0.0384
+batch_1,cam3_02231,added: pin box,pin,7 0.5389 0.6768 0.0346 0.0308
+batch_1,cam3_02231,added: pin box,pin,7 0.0205 0.6418 0.0411 0.0514
+batch_1,cam3_02231,added: pin box,pin,7 0.4856 0.6607 0.0622 0.0715
+batch_1,cam3_05351,deleted: not an object,red part,2 0.0169 0.3782 0.0338 0.0165
+batch_1,cam3_05351,added: pin box,pin,7 0.6774 0.5444 0.0478 0.0572
+batch_1,cam3_05351,added: pin box,pin,7 0.5834 0.4348 0.0286 0.0588
+batch_1,cam3_08601,deleted: not a pin half,blue part,1 0.1395 0.4561 0.0773 0.0495
+batch_1,cam3_08601,deleted: not an object,blue part,1 0.5316 0.8033 0.0200 0.0376
+batch_1,cam3_08601,added: pin box,pin,7 0.3378 0.5330 0.0815 0.1336
+batch_1,cam3_08791,added: pin box,pin,7 0.9771 0.5887 0.0439 0.0598
+batch_1,cam3_08791,added: pin box,pin,7 0.8413 0.4866 0.0180 0.0315
+batch_1,cam3_08791,added: pin box,pin,7 0.7291 0.5096 0.0819 0.0542
+batch_1,cam3_08791,added: pin box,pin,7 0.7115 0.5097 0.0458 0.0527
+batch_1,cam3_08791,added: pin box,pin,7 0.7523 0.5029 0.0358 0.0379
+batch_1,cam3_08791,added: pin box,pin,7 0.4175 0.4408 0.0476 0.0402
+batch_1,cam3_08791,added: pin box,pin,7 0.3390 0.5148 0.0709 0.0771
+batch_1,cam3_08961,added: pin box,pin,7 0.6064 0.8545 0.0802 0.1384
+batch_1,cam3_08961,added: pin box,pin,7 0.3506 0.6770 0.0515 0.1157
+batch_1,cam3_09301,added: pin box,pin,7 0.5596 0.6312 0.0677 0.0978
+batch_1,cam3_09301,added: pin box,pin,7 0.5643 0.7125 0.0652 0.1181
+batch_1,cam3_09301,added: pin box,pin,7 0.4800 0.6091 0.0309 0.0454
+batch_1,cam3_09471,added: pin box,pin,7 0.2377 0.8166 0.0849 0.1348
+batch_1,cam3_09471,added: pin box,pin,7 0.2871 0.8115 0.0352 0.0673
+batch_1,cam3_09471,added: pin box,pin,7 0.7140 0.6985 0.0582 0.0965
+batch_1,cam3_09471,added: pin box,pin,7 0.7258 0.6510 0.0226 0.0277
+batch_1,cam3_09471,added: pin box,pin,7 0.6906 0.6144 0.0411 0.0446
+batch_1,cam3_09641,added: pin box,pin,7 0.2723 0.7610 0.1139 0.2200
+batch_1,cam3_09641,added: pin box,pin,7 0.3994 0.6467 0.0246 0.0342
+batch_1,cam3_09641,added: pin box,pin,7 0.3366 0.8004 0.0343 0.0665
+batch_1,cam3_09641,added: pin box,pin,7 0.7555 0.6922 0.0559 0.0939
+batch_1,cam3_09641,added: pin box,pin,7 0.4211 0.7056 0.0500 0.0538
+batch_1,cam3_09811,added: pin box,pin,7 0.4072 0.6838 0.0633 0.1121
+batch_1,cam3_09811,added: pin box,pin,7 0.7453 0.6887 0.0564 0.0951
+batch_2,cam0_00331,added: pin box,pin,7 0.0117 0.8193 0.0234 0.1174
+batch_2,cam0_03391,added: pin box,pin,7 0.6790 0.9335 0.0663 0.0860
+batch_2,cam0_03391,added: pin box,pin,7 0.0104 0.9203 0.0209 0.0777
+batch_2,cam0_06751,added: pin box,pin,7 0.2202 0.7735 0.0339 0.0387
+batch_2,cam0_06751,added: pin box,pin,7 0.6201 0.7962 0.0556 0.0371
+batch_2,cam0_06751,added: pin box,pin,7 0.6798 0.8053 0.0423 0.0445
+batch_2,cam0_06751,added: pin box,pin,7 0.9801 0.6188 0.0305 0.0500
+batch_2,cam0_07921,added: pin box,pin,7 0.4643 0.8168 0.0251 0.1038
+batch_2,cam0_08611,added: pin box,pin,7 0.2429 0.6511 0.0501 0.0457
+batch_2,cam0_09301,added: pin box,pin,7 0.6567 0.8095 0.0391 0.1042
+batch_2,cam0_09471,added: pin box,pin,7 0.7945 0.7500 0.0156 0.0300
+batch_2,cam0_09471,added: pin box,pin,7 0.8023 0.7025 0.0234 0.0425
+batch_2,cam0_09811,deleted: under 6 pixels,yellow part,0 0.7457 0.7431 0.0227 0.0037
+batch_2,cam1_01531,deleted: not an object,red part,2 0.2499 0.9921 0.0513 0.0147
+batch_2,cam1_01531,added: pin box,pin,7 0.4419 0.3988 0.0616 0.0935
+batch_2,cam1_01531,added: pin box,pin,7 0.4196 0.4230 0.0408 0.0523
+batch_2,cam1_03611,deleted: not an object,yellow part,0 0.8238 0.3194 0.0207 0.0325
+batch_2,cam1_03611,added: pin box,pin,7 0.6074 0.2112 0.0352 0.0550
+batch_2,cam1_08181,added: pin box,pin,7 0.7079 0.6408 0.1342 0.1057
+batch_2,cam1_08701,added: pin box,pin,7 0.8123 0.1102 0.0271 0.0410
+batch_2,cam1_08871,added: pin box,pin,7 0.3437 0.3504 0.0922 0.1459
+batch_2,cam1_08871,added: pin box,pin,7 0.4412 0.4083 0.0481 0.0552
+batch_2,cam1_08871,added: pin box,pin,7 0.8092 0.5703 0.0441 0.0691
+batch_2,cam1_09041,added: pin box,pin,7 0.6461 0.3723 0.0585 0.0534
+batch_2,cam1_09041,added: pin box,pin,7 0.7142 0.5753 0.0399 0.0604
+batch_2,cam1_09471,added: pin box,pin,7 0.2373 0.4502 0.0594 0.0572
+batch_2,cam1_09471,added: pin box,pin,7 0.2849 0.9214 0.1302 0.1571
+batch_2,cam1_09471,added: pin box,pin,7 0.2555 0.4787 0.0319 0.0526
+batch_2,cam1_09471,added: pin box,pin,7 0.2684 0.5446 0.0191 0.0522
+batch_2,cam1_09641,added: pin box,pin,7 0.2771 0.4505 0.0659 0.0886
+batch_2,cam1_09641,added: pin box,pin,7 0.3054 0.5383 0.0268 0.0585
+batch_2,cam1_09811,added: pin box,pin,7 0.0168 0.5343 0.0337 0.0575
+batch_2,cam1_09811,added: pin box,pin,7 0.2976 0.5437 0.0242 0.0586
+batch_2,cam2_03721,deleted: not an object,red part,2 0.0224 0.7780 0.0448 0.1707
+batch_2,cam2_03721,added: pin box,pin,7 0.4488 0.2570 0.0254 0.0451
+batch_2,cam2_03721,added: pin box,pin,7 0.8433 0.2120 0.0205 0.0341
+batch_2,cam2_08151,added: pin box,pin,7 0.1701 0.4402 0.0546 0.0880
+batch_2,cam2_08151,added: pin box,pin,7 0.7532 0.4288 0.0544 0.1074
+batch_2,cam2_08151,added: pin box,pin,7 0.9907 0.2830 0.0187 0.0384
+batch_2,cam2_08151,added: pin box,pin,7 0.6649 0.3616 0.0623 0.0811
+batch_2,cam2_08151,added: pin box,pin,7 0.6398 0.4749 0.0270 0.0461
+batch_2,cam2_08151,added: pin box,pin,7 0.4440 0.2648 0.0293 0.0471
+batch_2,cam2_08321,added: pin box,pin,7 0.2471 0.3356 0.0451 0.0644
+batch_2,cam2_08321,added: pin box,pin,7 0.5393 0.3921 0.0282 0.0329
+batch_2,cam3_04301,added: pin box,pin,7 0.1703 0.4879 0.0328 0.0857
+batch_2,cam3_04301,added: pin box,pin,7 0.0113 0.5938 0.0227 0.0350
+batch_2,cam3_04301,added: pin box,pin,7 0.0480 0.6112 0.0273 0.0475
+batch_2,cam3_05691,added: pin box,pin,7 0.7518 0.5261 0.0319 0.0488
+batch_2,cam3_05691,added: pin box,pin,7 0.6082 0.5372 0.0244 0.0420
+batch_2,cam3_08661,deleted: not an object,blue part,1 0.5990 0.9666 0.0294 0.0651
+batch_2,cam3_08661,added: pin box,pin,7 0.9753 0.9500 0.0494 0.1000
+batch_2,cam3_08661,added: pin box,pin,7 0.5989 0.6148 0.0539 0.0811
+batch_2,cam3_08661,added: pin box,pin,7 0.4011 0.6402 0.0364 0.0781
+batch_2,cam3_08831,relabelled -> blue goal,blue part,4 0.0327 0.7509 0.0655 0.1638
+batch_2,cam3_09001,added: pin box,pin,7 0.8194 0.6344 0.0351 0.0615
+batch_2,cam3_09001,added: pin box,pin,7 0.8313 0.5556 0.0328 0.0538
+batch_2,cam3_09171,added: pin box,pin,7 0.7340 0.7119 0.0683 0.1396
+batch_2,cam3_09171,added: pin box,pin,7 0.3980 0.6131 0.1039 0.2288
+batch_2,cam3_09511,added: pin box,pin,7 0.0928 0.6162 0.0891 0.1930
+batch_2,cam3_09681,added: pin box,pin,7 0.4182 0.6836 0.0630 0.1112
+batch_3,cam0_02201,added: pin box,pin,7 0.3420 0.7713 0.0651 0.0603
+batch_3,cam0_02201,added: pin box,pin,7 0.2928 0.8171 0.0783 0.0738
+batch_3,cam0_02201,added: pin box,pin,7 0.6633 0.5713 0.0297 0.0575
+batch_3,cam0_03731,added: pin box,pin,7 0.2124 0.8069 0.0470 0.0717
+batch_3,cam0_03731,added: pin box,pin,7 0.2127 0.8886 0.0431 0.0650
+batch_3,cam0_05491,added: pin box,pin,7 0.8534 0.9183 0.0325 0.0616
+batch_3,cam0_07961,added: pin box,pin,7 0.3545 0.8844 0.0935 0.1304
+batch_3,cam0_07961,added: pin box,pin,7 0.4123 0.8887 0.0308 0.0634
+batch_3,cam0_07961,added: pin box,pin,7 0.5659 0.8256 0.0204 0.0953
+batch_3,cam0_07961,added: pin box,pin,7 0.5961 0.6294 0.0266 0.0462
+batch_3,cam0_08481,relabelled -> blue goal,blue part,4 0.1633 0.8803 0.0920 0.0927
+batch_3,cam0_08481,added: pin box,pin,7 0.1494 0.8008 0.0744 0.0991
+batch_3,cam0_09341,added: pin box,pin,7 0.4169 0.8025 0.0364 0.0876
+batch_3,cam0_09511,added: pin box,pin,7 0.7027 0.7969 0.0544 0.0805
+batch_3,cam0_09511,added: pin box,pin,7 0.7805 0.7213 0.0333 0.0927
+batch_3,cam0_09511,added: pin box,pin,7 0.7179 0.7590 0.0352 0.0423
+batch_3,cam0_09511,added: pin box,pin,7 0.6320 0.6262 0.0531 0.0850
+batch_3,cam0_09681,added: pin box,pin,7 0.8339 0.7182 0.0337 0.0963
+batch_3,cam1_00011,deleted: under 6 pixels,yellow part,0 0.3348 0.3094 0.0320 0.0063
+batch_3,cam1_00011,added: pin box,pin,7 0.3524 0.4473 0.0232 0.0420
+batch_3,cam1_00011,added: pin box,pin,7 0.1980 0.3531 0.0305 0.0387
+batch_3,cam1_00011,added: pin box,pin,7 0.0367 0.3500 0.0312 0.0475
+batch_3,cam1_02121,deleted: under 6 pixels,yellow part,0 0.5375 0.3050 0.0047 0.0075
+batch_3,cam1_02121,added: pin box,pin,7 0.7456 0.3247 0.0853 0.3218
+batch_3,cam1_02121,added: pin box,pin,7 0.6795 0.3974 0.0292 0.0507
+batch_3,cam1_02121,added: pin box,pin,7 0.0073 0.4301 0.0146 0.0539
+batch_3,cam1_02121,added: pin box,pin,7 0.0142 0.4957 0.0284 0.0639
+batch_3,cam1_02121,added: pin box,pin,7 0.4762 0.3643 0.0279 0.0302
+batch_3,cam1_08221,deleted: under 6 pixels,yellow part,0 0.9785 0.5869 0.0383 0.0063
+batch_3,cam1_08221,added: pin box,pin,7 0.3348 0.4677 0.0850 0.1662
+batch_3,cam1_08741,added: pin box,pin,7 0.6238 0.4412 0.0336 0.0600
+batch_3,cam1_08911,added: pin box,pin,7 0.6255 0.3875 0.0739 0.0726
+batch_3,cam1_08911,added: pin box,pin,7 0.6836 0.5950 0.0234 0.0750
+batch_3,cam1_09081,deleted: under 6 pixels,yellow part,0 0.0395 0.4631 0.0039 0.0163
+batch_3,cam1_09081,added: pin box,pin,7 0.3066 0.4342 0.0450 0.0551
+batch_3,cam1_09081,added: pin box,pin,7 0.3826 0.4217 0.0417 0.0537
+batch_3,cam1_09081,added: pin box,pin,7 0.6098 0.3875 0.0195 0.0300
+batch_3,cam1_09081,added: pin box,pin,7 0.6742 0.5787 0.0125 0.0725
+batch_3,cam1_09081,added: pin box,pin,7 0.7031 0.5631 0.0406 0.0612
+batch_3,cam1_09081,added: pin box,pin,7 0.5699 0.3575 0.0195 0.0275
+batch_3,cam1_09261,deleted: under 6 pixels,cup,9 0.0887 0.4894 0.0383 0.0037
+batch_3,cam1_09261,added: pin box,pin,7 0.2587 0.8663 0.1541 0.2673
+batch_3,cam1_09261,added: pin box,pin,7 0.2809 0.3581 0.1008 0.1812
+batch_3,cam1_09511,added: pin box,pin,7 0.2297 0.7500 0.0379 0.0893
+batch_3,cam1_09511,added: pin box,pin,7 0.2261 0.4675 0.0589 0.0830
+batch_3,cam1_09511,added: pin box,pin,7 0.2707 0.9237 0.1288 0.1527
+batch_3,cam1_09511,added: pin box,pin,7 0.2026 0.7157 0.0299 0.0337
+batch_3,cam1_09511,added: pin box,pin,7 0.3527 0.3811 0.1589 0.2484
+batch_3,cam1_09511,added: pin box,pin,7 0.2016 0.4677 0.0189 0.0321
+batch_3,cam1_09511,added: pin box,pin,7 0.4988 0.6900 0.0258 0.0525
+batch_3,cam1_09681,added: pin box,pin,7 0.5265 0.3824 0.0536 0.0605
+batch_3,cam1_09681,added: pin box,pin,7 0.2949 0.1425 0.0383 0.1100
+batch_3,cam1_09681,added: pin box,pin,7 0.0226 0.5317 0.0377 0.0600
+batch_3,cam1_09681,added: pin box,pin,7 0.5702 0.3850 0.0272 0.0354
+batch_3,cam1_09681,added: pin box,pin,7 0.2945 0.2794 0.0281 0.0537
+batch_3,cam2_05591,added: pin box,pin,7 0.7828 0.1681 0.0344 0.0563
+batch_3,cam2_08031,added: pin box,pin,7 0.1914 0.3350 0.0265 0.0474
+batch_3,cam2_08191,added: pin box,pin,7 0.0830 0.5399 0.0539 0.1448
+batch_3,cam2_08361,added: pin box,pin,7 0.6681 0.2888 0.0439 0.0645
+batch_3,cam2_08361,added: pin box,pin,7 0.9145 0.2494 0.0195 0.0462
+batch_3,cam2_08631,added: pin box,pin,7 0.2930 0.0712 0.0187 0.0375
+batch_3,cam3_00901,added: pin box,pin,7 0.0123 0.9425 0.0245 0.1151
+batch_3,cam3_00901,added: pin box,pin,7 0.5316 0.6277 0.0273 0.0851
+batch_3,cam3_00901,added: pin box,pin,7 0.5434 0.5519 0.0320 0.0512
+batch_3,cam3_03121,added: pin box,pin,7 0.6504 0.5038 0.0367 0.0625
+batch_3,cam3_03121,added: pin box,pin,7 0.0309 0.6495 0.0572 0.0564
+batch_3,cam3_03121,added: pin box,pin,7 0.0619 0.7301 0.0770 0.0888
+batch_3,cam3_03121,added: pin box,pin,7 0.2339 0.5938 0.0230 0.0289
+batch_3,cam3_03121,added: pin box,pin,7 0.1083 0.6154 0.0427 0.0391
+batch_3,cam3_04631,added: pin box,pin,7 0.3433 0.9045 0.1282 0.1910
+batch_3,cam3_04631,added: pin box,pin,7 0.2148 0.0269 0.0578 0.0488
+batch_3,cam3_07921,deleted: not an object,blue part,1 0.4609 0.9234 0.0242 0.0468
+batch_3,cam3_07921,deleted: not an object,blue part,1 0.4464 0.8648 0.0201 0.0440
+batch_3,cam3_07921,deleted: not an object,blue part,1 0.4713 0.7436 0.0177 0.0389
+batch_3,cam3_07921,deleted: not an object,blue part,1 0.4340 0.8235 0.0177 0.0299
+batch_3,cam3_08701,added: pin box,pin,7 0.2455 0.6706 0.1250 0.1216
+batch_3,cam3_08701,added: pin box,pin,7 0.0440 0.6236 0.0880 0.1397
+batch_3,cam3_09211,added: pin box,pin,7 0.7325 0.6986 0.0675 0.1402
+batch_3,cam3_09211,added: pin box,pin,7 0.9941 0.6357 0.0117 0.0554
+batch_3,cam3_09381,added: pin box,pin,7 0.1670 0.6570 0.0486 0.0758
+batch_3,cam3_09381,added: pin box,pin,7 0.2320 0.6711 0.0627 0.1031
+batch_3,cam3_09381,added: pin box,pin,7 0.2346 0.7566 0.0653 0.1255
+batch_3,cam3_09561,added: pin box,pin,7 0.1723 0.7012 0.0491 0.0900
+batch_3,cam3_09561,added: pin box,pin,7 0.6958 0.6954 0.0571 0.0959
+batch_3,cam3_09731,added: pin box,pin,7 0.4182 0.6832 0.0631 0.1110
+batch_3,cam3_09731,added: pin box,pin,7 0.7553 0.6896 0.0563 0.0935
+batch_4,cam0_08181,added: pin box,pin,7 0.9860 0.9500 0.0281 0.1000
+batch_4,cam0_08181,added: pin box,pin,7 0.9859 0.9016 0.0282 0.1054
+batch_4,cam0_08181,added: pin box,pin,7 0.9893 0.9210 0.0213 0.0648
+batch_4,cam0_09381,added: pin box,pin,7 0.3364 0.8240 0.0380 0.1009
+batch_4,cam0_09381,added: pin box,pin,7 0.8056 0.8196 0.0448 0.0456
+batch_4,cam0_09381,added: pin box,pin,7 0.8793 0.8161 0.0347 0.0386
+batch_4,cam0_09381,added: pin box,pin,7 0.3073 0.8072 0.0207 0.0308
+batch_4,cam0_09381,added: pin box,pin,7 0.7324 0.7125 0.0242 0.0625
+batch_4,cam0_09551,added: pin box,pin,7 0.7030 0.7981 0.0544 0.0801
+batch_4,cam0_09551,added: pin box,pin,7 0.7185 0.7600 0.0350 0.0420
+batch_4,cam0_09731,added: pin box,pin,7 0.7565 0.7962 0.0530 0.0804
+batch_4,cam0_09731,added: pin box,pin,7 0.7718 0.7583 0.0351 0.0411
+batch_4,cam0_09731,added: pin box,pin,7 0.8352 0.7457 0.0250 0.0390
+batch_4,cam0_09731,added: pin box,pin,7 0.8391 0.6981 0.0187 0.0362
+batch_4,cam1_00491,added: pin box,pin,7 0.0737 0.7597 0.0870 0.1360
+batch_4,cam1_00491,added: pin box,pin,7 0.0128 0.7309 0.0255 0.1475
+batch_4,cam1_04451,deleted: not an object,blue part,1 0.0069 0.6178 0.0137 0.0488
+batch_4,cam1_04451,added: pin box,pin,7 0.0624 0.9446 0.1050 0.1107
+batch_4,cam1_04451,added: pin box,pin,7 0.5415 0.4527 0.0277 0.0318
+batch_4,cam1_07921,added: pin box,pin,7 0.1796 0.5678 0.0578 0.0662
+batch_4,cam1_07921,added: pin box,pin,7 0.1045 0.5455 0.0597 0.0609
+batch_4,cam1_07921,added: pin box,pin,7 0.1708 0.5678 0.0398 0.0672
+batch_4,cam1_08091,added: pin box,pin,7 0.7672 0.6790 0.1205 0.0975
+batch_4,cam1_08261,added: pin box,pin,7 0.2666 0.5110 0.0924 0.1903
+batch_4,cam1_08261,added: pin box,pin,7 0.5680 0.5265 0.0842 0.0859
+batch_4,cam1_08611,added: pin box,pin,7 0.4281 0.5500 0.0359 0.1425
+batch_4,cam1_08781,added: pin box,pin,7 0.9836 0.3000 0.0327 0.0758
+batch_4,cam1_08781,added: pin box,pin,7 0.6171 0.9921 0.0408 0.0157
+batch_4,cam1_08951,added: pin box,pin,7 0.6586 0.3890 0.0722 0.0714
+batch_4,cam1_08951,added: pin box,pin,7 0.7650 0.7541 0.1129 0.2233
+batch_4,cam1_08951,added: pin box,pin,7 0.3307 0.4398 0.0459 0.0547
+batch_4,cam1_08951,added: pin box,pin,7 0.4064 0.4264 0.0409 0.0567
+batch_4,cam1_08951,added: pin box,pin,7 0.7305 0.4371 0.0878 0.1063
+batch_4,cam1_09131,deleted: under 6 pixels,yellow part,0 0.6398 0.3600 0.0156 0.0075
+batch_4,cam1_09131,added: pin box,pin,7 0.1880 0.4083 0.0428 0.0584
+batch_4,cam1_09131,added: pin box,pin,7 0.2289 0.3394 0.0359 0.0537
+batch_4,cam1_09301,added: pin box,pin,7 0.9899 0.4409 0.0202 0.0785
+batch_4,cam1_09301,added: pin box,pin,7 0.1820 0.3206 0.0328 0.0488
+batch_4,cam1_09551,added: pin box,pin,7 0.2706 0.9235 0.1289 0.1530
+batch_4,cam1_09551,added: pin box,pin,7 0.3536 0.3836 0.1577 0.2484
+batch_4,cam1_09551,added: pin box,pin,7 0.2016 0.4680 0.0189 0.0330
+batch_4,cam1_09551,added: pin box,pin,7 0.2410 0.4781 0.0305 0.0512
+batch_4,cam1_09551,added: pin box,pin,7 0.4137 0.4300 0.0289 0.0225
+batch_4,cam1_09551,added: pin box,pin,7 0.3867 0.4194 0.0250 0.0362
+batch_4,cam1_09731,added: pin box,pin,7 0.2774 0.4535 0.0654 0.0903
+batch_4,cam1_09731,added: pin box,pin,7 0.0227 0.5317 0.0377 0.0586
+batch_4,cam1_09731,added: pin box,pin,7 0.3069 0.5414 0.0245 0.0584
+batch_4,cam2_06151,added: pin box,pin,7 0.2449 0.0788 0.0430 0.0800
+batch_4,cam2_08071,deleted: not an object,red part,2 0.2485 0.9631 0.0413 0.0727
+batch_4,cam2_08071,deleted: not an object,red part,2 0.9949 0.3181 0.0055 0.0387
+batch_4,cam2_08071,added: pin box,pin,7 0.2371 0.5160 0.0527 0.1258
+batch_4,cam2_08071,added: pin box,pin,7 0.0872 0.5374 0.0518 0.0918
+batch_4,cam2_08241,added: pin box,pin,7 0.8885 0.2726 0.0463 0.0476
+batch_4,cam2_08241,added: pin box,pin,7 0.0817 0.5585 0.0570 0.1526
+batch_4,cam2_08241,added: pin box,pin,7 0.5305 0.7781 0.0312 0.0488
+batch_4,cam2_08401,added: pin box,pin,7 0.5061 0.2996 0.0427 0.0580
+batch_4,cam2_08401,added: pin box,pin,7 0.1563 0.4000 0.0752 0.0566
+batch_4,cam3_01451,deleted: not a pin half,red part,2 0.9141 0.8008 0.1023 0.1653
+batch_4,cam3_01451,relabelled -> red loader,red goal,13 0.9252 0.5654 0.1246 0.6358
+batch_4,cam3_01451,added: pin box,pin,7 0.9234 0.7419 0.0859 0.2787
+batch_4,cam3_03461,deleted: not an object,yellow part,0 0.0824 0.0563 0.0695 0.1000
+batch_4,cam3_03461,added: pin box,pin,7 0.6666 0.9721 0.1311 0.0557
+batch_4,cam3_03461,added: pin box,pin,7 0.9106 0.8861 0.0821 0.0736
+batch_4,cam3_03461,added: pin box,pin,7 0.7794 0.9871 0.0632 0.0258
+batch_4,cam3_03461,added: pin box,pin,7 0.5585 0.7169 0.0420 0.0637
+batch_4,cam3_03461,added: pin box,pin,7 0.7344 0.9715 0.1546 0.0570
+batch_4,cam3_03461,added: pin box,pin,7 0.7136 0.9719 0.1120 0.0562
+batch_4,cam3_03461,added: pin box,pin,7 0.9775 0.8235 0.0450 0.0487
+batch_4,cam3_04981,added: pin box,pin,7 0.7706 0.5422 0.0506 0.0575
+batch_4,cam3_04981,added: pin box,pin,7 0.0169 0.6518 0.0338 0.0943
+batch_4,cam3_04981,added: pin box,pin,7 0.9335 0.5533 0.0257 0.0257
+batch_4,cam3_04981,added: pin box,pin,7 0.8667 0.5405 0.0280 0.0251
+batch_4,cam3_06571,deleted: not an object,blue part,1 0.3463 0.8812 0.0223 0.0576
+batch_4,cam3_06571,added: pin box,pin,7 0.6396 0.4361 0.0274 0.0568
+batch_4,cam3_08561,relabelled -> blue goal,blue part,4 0.2817 0.4903 0.0529 0.0777
+batch_4,cam3_08561,deleted: not an object,blue part,1 0.4993 0.9212 0.0205 0.0378
+batch_4,cam3_08561,deleted: not an object,blue part,1 0.5423 0.8878 0.0331 0.1176
+batch_4,cam3_08911,added: pin box,pin,7 0.9880 0.6518 0.0239 0.0821
+batch_4,cam3_09431,added: pin box,pin,7 0.0891 0.6376 0.0311 0.0623
+batch_4,cam3_09431,added: pin box,pin,7 0.0910 0.5656 0.0305 0.0663
+batch_4,cam3_09601,added: pin box,pin,7 0.6977 0.6896 0.0581 0.0965
+batch_4,cam3_09601,added: pin box,pin,7 0.7098 0.6475 0.0180 0.0375
+batch_4,cam3_09771,added: pin box,pin,7 0.4869 0.6183 0.0414 0.0634
+batch_4,cam3_09771,added: pin box,pin,7 0.7554 0.6893 0.0568 0.0943
+batch_4,cam3_09771,added: pin box,pin,7 0.4898 0.5469 0.0359 0.0712
